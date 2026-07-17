@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "id": "rec-001",
+      "service": "auth-service",
+      "environment": "production",
+      "status": "healthy",
+      "deployedAt": "2026-07-14T09:12:00Z",
+      "version": "2.4.1",
+      "region": "us-east-1",
+      "cpuPercent": 42.5,
+      "memoryPercent": 61.0
+    },
+    {
+      "id": "rec-002",
+      "service": "payments-service",
+      "environment": "production",
+      "status": "degraded",
+      "deployedAt": "2026-07-15T18:45:00Z",
+      "version": "1.9.3",
+      "region": "us-east-1",
+      "cpuPercent": 78.2,
+      "memoryPercent": 84.7
+    },
+    {
+      "id": "rec-003",
+      "service": "search-service",
+      "environment": "staging",
+      "status": "healthy",
+      "deployedAt": "2026-07-16T11:03:00Z",
+      "version": "3.0.0-rc2",
+      "region": "eu-west-1",
+      "cpuPercent": 15.9,
+      "memoryPercent": 33.4
+    },
+    {
+      "id": "rec-004",
+      "service": "notifications-service",
+      "environment": "production",
+      "status": "down",
+      "deployedAt": "2026-07-13T22:30:00Z",
+      "version": "0.8.7",
+      "region": "ap-southeast-2",
+      "cpuPercent": 0.0,
+      "memoryPercent": 0.0
+    },
+    {
+      "id": "rec-005",
+      "service": "auth-service",
+      "environment": "staging",
+      "status": "healthy",
+      "deployedAt": "2026-07-17T07:20:00Z",
+      "version": "2.5.0-beta",
+      "region": "eu-west-1",
+      "cpuPercent": 22.1,
+      "memoryPercent": 48.8
+    },
+    {
+      "id": "rec-006",
+      "service": "gateway-service",
+      "environment": "production",
+      "status": "degraded",
+      "deployedAt": "2026-07-16T14:55:00Z",
+      "version": "4.1.2",
+      "region": "us-west-2",
+      "cpuPercent": 66.4,
+      "memoryPercent": 72.9
+    }
+  ]
+}
